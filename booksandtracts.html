@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jesus Andreious Army - Inspiring Christian books and free tracts by Jerry Emeseh for spiritual growth, revival, and global evangelism.">
+    <meta name="keywords" content="Christian books, Jesus messages, revival, evangelization, success principles, gospel truth, free tracts, Jesus Andreious Army">
+    <title>Books & Tracts | Jesus Andreious Army</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- DYNAMIC COLOR PALETTE & VARIABLES --- */
+        :root {
+            --primary-green: #0a4d28; /* Rich Forest Green */
+            --light-green: #e8f5e9;
+            --accent-gold: #d4af37; /* Metallic Gold */
+            --pure-white: #ffffff;
+            --dark-bg: #121212;
+            --text-dark: #2c3e50;
+            --text-muted: #555555;
+            --transition-smooth: all 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-dark);
+            background-color: #fafafa;
+            overflow-x: hidden;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5 {
+            font-family: 'Cinzel', serif;
+            color: var(--primary-green);
+            font-weight: 700;
+        }
+
+        p {
+            text-align: justify; /* Preserving user's preferred justified layout */
+            line-height: 1.8;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Glassmorphism Navbar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.85) !important;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+            transition: var(--transition-smooth);
+        }
+
+        .navbar-brand {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: var(--primary-green) !important;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            color: var(--text-dark) !important;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            margin: 0 10px;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--accent-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-green) !important;
+        }
+
+        /* Parallax Hero Section */
+        .hero {
+            position: relative;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(rgba(10, 77, 40, 0.85), rgba(10, 77, 40, 0.95)), url('https://images.unsplash.com/photo-1438032005730-c779502df39b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover fixed;
+            color: var(--pure-white);
+            text-align: center;
+            border-bottom: 5px solid var(--accent-gold);
+        }
+
+        .hero h1 {
+            color: var(--pure-white);
+            font-size: 4rem;
+            text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+            margin-bottom: 20px;
+        }
+
+        .hero p.lead {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--accent-gold);
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 30px auto;
+        }
+
+        /* Buttons */
+        .btn-custom {
+            background-color: var(--accent-gold);
+            color: var(--primary-green);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 12px 30px;
+            border-radius: 50px;
+            border: 2px solid var(--accent-gold);
+            transition: var(--transition-smooth);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-custom:hover {
+            background-color: transparent;
+            color: var(--accent-gold);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline-custom {
+            border: 2px solid var(--primary-green);
+            color: var(--primary-green);
+            border-radius: 50px;
+            font-weight: 600;
+            padding: 8px 20px;
+            transition: var(--transition-smooth);
+        }
+
+        .btn-outline-custom:hover {
+            background-color: var(--primary-green);
+            color: var(--pure-white);
+        }
+
+        .btn-success {
+            background-color: var(--primary-green);
+            border: none;
+            border-radius: 30px;
+            padding: 10px 20px;
+            font-weight: 600;
+            transition: var(--transition-smooth);
+        }
+        
+        .btn-success:hover {
+            background-color: #073a1e;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(10, 77, 40, 0.3);
+        }
+
+        /* Section Titles */
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -15px;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-gold);
+        }
+
+        /* Dynamic Cards */
+        .card {
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            background: var(--pure-white);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(10, 77, 40, 0.15);
+        }
+
+        .card-img-top {
+            height: 280px;
+            object-fit: contain; /* Changed from cover to contain to prevent cropping */
+            background-color: var(--light-green); /* Provides a nice frame for the book cover */
+            padding: 15px; /* Ensures the book cover doesn't touch the absolute edges */
+            border-bottom: 4px solid var(--accent-gold);
+            transition: var(--transition-smooth);
+        }
+
+        .card:hover .card-img-top {
+            transform: scale(1.05);
+        }
+
+        .card-body {
+            padding: 25px;
+            background-color: var(--pure-white);
+            position: relative;
+            z-index: 2;
+        }
+
+        .card-footer {
+            background-color: transparent;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            padding: 15px 25px;
+        }
+
+        /* Tract Specific adjustments */
+        .tract-card .card-img-top {
+            height: 220px;
+            object-fit: contain;
+            background: var(--light-green);
+        }
+
+        /* About Section */
+        .about-section {
+            background-color: var(--pure-white);
+            position: relative;
+        }
+        
+        .about-img-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        .about-img-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -15px;
+            left: -15px;
+            right: 15px;
+            bottom: 15px;
+            border: 3px solid var(--accent-gold);
+            border-radius: 20px;
+            z-index: 0;
+        }
+
+        .about-img {
+            border-radius: 20px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Scroll Animations (The "Good Scrolls") */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--primary-green);
+            color: var(--light-green);
+            border-top: 5px solid var(--accent-gold);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer::before {
+            content: '\f56b'; /* Cross icon */
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            font-size: 20rem;
+            color: rgba(255, 255, 255, 0.03);
+            right: -50px;
+            bottom: -50px;
+            transform: rotate(-15deg);
+            z-index: 0;
+        }
+
+        .footer h5 {
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .footer p, .footer a, .footer form {
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer a {
+            color: var(--pure-white);
+            transition: color 0.3s;
+        }
+
+        .footer a:hover {
+            color: var(--accent-gold);
+        }
+
+        .footer-bottom {
+            background-color: #063119;
+            padding: 20px 0;
+            font-size: 0.9rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Back to top */
+        #backToTop {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--accent-gold);
+            color: var(--primary-green);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            border: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+            z-index: 1000;
+        }
+
+        #backToTop.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        #backToTop:hover {
+            background-color: var(--primary-green);
+            color: var(--accent-gold);
+            transform: translateY(-5px);
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p.lead { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Dynamic Glassmorphism Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fa-solid fa-cross me-2" style="color: var(--accent-gold);"></i>Jesus Andreious Army</a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#about">About Author</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#books">Library</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tracts">Free Tracts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#partner">Partner</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-custom btn-sm px-4" href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- Parallax Hero -->
+<section class="hero" id="hero">
+    <div class="container reveal-up">
+        <h1>Transform Your Spirit</h1>
+        <p class="lead">"For the word of God is quick, and powerful, and sharper than any twoedged sword..." - Hebrews 4:12</p>
+        <div class="mt-4">
+            <a href="#books" class="btn btn-custom me-3"><i class="fa-solid fa-book-bible me-2"></i>Explore Books</a>
+            <a href="#tracts" class="btn btn-outline-light" style="border-radius: 50px; padding: 12px 30px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;"><i class="fa-solid fa-download me-2"></i>Get Free Tracts</a>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about-section py-5" id="about">
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-5 text-center mb-5 mb-lg-0 reveal-up">
+                <div class="about-img-wrapper">
+                    <img src="IMG-20251025-WA0010.jpg" alt="Jerry Emeseh" class="img-fluid about-img" loading="lazy">
+                </div>
+            </div>
+            <div class="col-lg-7 reveal-up" style="transition-delay: 0.2s;">
+                <h2 class="section-title text-start mb-4">The Author's Mandate</h2>
+                <p>Jerry Emeseh is a dedicated Christian author and minister serving within the <strong>Jesus Andreious Army</strong>. He is deeply passionate about spreading the pure Gospel and igniting genuine spiritual revival in a rapidly changing world.</p>
+                <p>With a profound commitment to biblical truth, Jerry’s writings focus on calling believers back to God’s ancient paths, addressing the moral decline in modern society, and promoting aggressive global evangelization. His resources are designed to awaken the spiritually asleep and equip the saints for the imminent return of Christ.</p>
+                <a href="biography.html" target="_blank" rel="noopener noreferrer" class="btn btn-outline-custom mt-3">Read Full Biography <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Books Library -->
+<section class="books py-5" id="books" style="background-color: var(--light-green);">
+    <div class="container py-5">
+        <div class="text-center reveal-up">
+            <h2 class="section-title">Divine Library</h2>
+            <p class="mb-5 mx-auto" style="max-width: 700px; text-align: center;">Invest in your spiritual growth. These inspired books carry prophetic messages, warnings, and teachings designed to align your life with heaven's frequency.</p>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Book 1 -->
+            <div class="col-lg-4 col-md-6 reveal-up">
+                <div class="card h-100">
+                    <div class="overflow-hidden">
+                        <img src="American.jpg" class="card-img-top w-100" alt="Jesus message to American churches" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Jesus Message and Warning to American Churches and Ministers</h5>
+                        <p class="card-text flex-grow-1">This book delivers a divine message from Jesus Christ to Americans, highlighting the moral decline in a nation once called “God’s own country.” It serves as a severe warning and call to repentance for churches, pastors, and believers worldwide to return to God’s ways before Christ's return.</p>
+                        <hr class="text-muted">
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <h4 class="mb-0" style="color: var(--accent-gold);">₦5,000</h4>
+                            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="m-0">
+                                <input type="hidden" name="cmd" value="_xclick">
+                                <input type="hidden" name="business" value="">
+                                <input type="hidden" name="item_name" value="Jesus Message and Warning Ebook">
+                                <input type="hidden" name="amount" value="5000.00">
+                                <input type="hidden" name="currency_code" value="NGN">
+                                <button type="submit" class="btn btn-success"><i class="fa-solid fa-cart-shopping me-2"></i>Buy</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 2 -->
+            <div class="col-lg-4 col-md-6 reveal-up" style="transition-delay: 0.1s;">
+                <div class="card h-100">
+                    <div class="overflow-hidden">
+                        <img src="Revival.jpg" class="card-img-top w-100" alt="Igniting the fire of God's revival" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Igniting the Fire of God's Revival Across Europe</h5>
+                        <p class="card-text flex-grow-1">This book stresses that revival is a divine awakening for spiritually dead or lukewarm believers. Revival rekindles God’s fire and zeal, distinct from mere religious activity. Without revival, the church remains ineffective; with it, spiritual life and apostolic power are renewed.</p>
+                        <hr class="text-muted">
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <h4 class="mb-0" style="color: var(--accent-gold);">₦5,000</h4>
+                            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="m-0">
+                                <input type="hidden" name="cmd" value="_xclick">
+                                <input type="hidden" name="business" value="">
+                                <input type="hidden" name="item_name" value="Igniting the Fire Ebook">
+                                <input type="hidden" name="amount" value="5000.00">
+                                <input type="hidden" name="currency_code" value="NGN">
+                                <button type="submit" class="btn btn-success"><i class="fa-solid fa-cart-shopping me-2"></i>Buy</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 3 -->
+            <div class="col-lg-4 col-md-6 reveal-up" style="transition-delay: 0.2s;">
+                <div class="card h-100">
+                    <div class="overflow-hidden">
+                        <img src="Evangelization.jpg" class="card-img-top w-100" alt="Jesus and the apostles model" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Jesus and the Apostles Model for Global Evangelization</h5>
+                        <p class="card-text flex-grow-1">A powerful critique of how many modern Christians prioritize personal blessings over Jesus' core mission. It urges readers to join the rare few who share God’s heartbeat for spreading the gospel, focusing on serving Christ’s kingdom through aggressive global outreach.</p>
+                        <hr class="text-muted">
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <h4 class="mb-0" style="color: var(--accent-gold);">₦5,000</h4>
+                            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="m-0">
+                                <input type="hidden" name="cmd" value="_xclick">
+                                <input type="hidden" name="business" value="">
+                                <input type="hidden" name="item_name" value="Global Evangelization Ebook">
+                                <input type="hidden" name="amount" value="5000.00">
+                                <input type="hidden" name="currency_code" value="NGN">
+                                <button type="submit" class="btn btn-success"><i class="fa-solid fa-cart-shopping me-2"></i>Buy</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 4 -->
+            <div class="col-lg-4 col-md-6 reveal-up">
+                <div class="card h-100">
+                    <div class="overflow-hidden">
+                        <img src="Success.jpg" class="card-img-top w-100" alt="Maximizing your thought process" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Maximizing Your Thought Process and Acting to Attain Success</h5>
+                        <p class="card-text flex-grow-1">Provides a practical, kingdom-based guide to achieving all-round success in spirit, soul, and body. True success encompasses more than wealth; it's about balanced fulfillment. Learn actionable steps for total success and living a highly purposeful life under God.</p>
+                        <hr class="text-muted">
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <h4 class="mb-0" style="color: var(--accent-gold);">₦5,000</h4>
+                            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="m-0">
+                                <input type="hidden" name="cmd" value="_xclick">
+                                <input type="hidden" name="business" value="">
+                                <input type="hidden" name="item_name" value="Maximizing Success Ebook">
+                                <input type="hidden" name="amount" value="5000.00">
+                                <input type="hidden" name="currency_code" value="NGN">
+                                <button type="submit" class="btn btn-success"><i class="fa-solid fa-cart-shopping me-2"></i>Buy</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 5 -->
+            <div class="col-lg-4 col-md-6 reveal-up" style="transition-delay: 0.1s;">
+                <div class="card h-100">
+                    <div class="overflow-hidden">
+                        <img src="mockery.jpg" class="card-img-top w-100" alt="Is following Jesus a joke?" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Is Following Jesus and Christianity Become a Joke in This Generation?</h5>
+                        <p class="card-text flex-grow-1">Just as Jesus wept over Jerusalem's blindness to true salvation, this book addresses how modern society mocks true faith. It illustrates that while people seek quick external fixes, Jesus brings deep spiritual transformation, calling the church back to absolute reverence.</p>
+                        <hr class="text-muted">
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <h4 class="mb-0" style="color: var(--accent-gold);">₦5,000</h4>
+                            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="m-0">
+                                <input type="hidden" name="cmd" value="_xclick">
+                                <input type="hidden" name="business" value="">
+                                <input type="hidden" name="item_name" value="Following Jesus Ebook">
+                                <input type="hidden" name="amount" value="5000.00">
+                                <input type="hidden" name="currency_code" value="NGN">
+                                <button type="submit" class="btn btn-success"><i class="fa-solid fa-cart-shopping me-2"></i>Buy</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Book 6 -->
+            <div class="col-lg-4 col-md-6 reveal-up" style="transition-delay: 0.2s;">
+                <div class="card h-100">
+                    <div class="overflow-hidden">
+                        <img src="Gospel.jpg" class="card-img-top w-100" alt="The truth of the gospel" loading="lazy">
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">The Truth of the Gospel as It Relates to Subjects in Scriptures</h5>
+                        <p class="card-text flex-grow-1">Addresses deeply misunderstood biblical subjects like worldliness, legalism, grace vs works, eternal security, tithing, prosperity gospel, divorce, and more. Guided by the Holy Spirit, it presents accurate, unfiltered scriptural perspectives crucial for every believer's eternity.</p>
+                        <hr class="text-muted">
+                        <div class="d-flex justify-content-between align-items-center mt-auto">
+                            <h4 class="mb-0" style="color: var(--accent-gold);">₦5,000</h4>
+                            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="m-0">
+                                <input type="hidden" name="cmd" value="_xclick">
+                                <input type="hidden" name="business" value="">
+                                <input type="hidden" name="item_name" value="Truth of the Gospel Ebook">
+                                <input type="hidden" name="amount" value="5000.00">
+                                <input type="hidden" name="currency_code" value="NGN">
+                                <button type="submit" class="btn btn-success"><i class="fa-solid fa-cart-shopping me-2"></i>Buy</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Free Evangelism Tracts -->
+<section class="tracts py-5 bg-white" id="tracts">
+    <div class="container py-5">
+        <div class="text-center reveal-up">
+            <h2 class="section-title">Evangelism Arsenal: Free Tracts</h2>
+            <p class="mb-5 mx-auto" style="max-width: 700px; text-align: center;">Download, print, and distribute these powerful tracts. They contain gripping, true-to-life stories designed by the Holy Spirit to arrest the attention of sinners and lead them to the cross.</p>
+        </div>
+
+        <div class="row g-4">
+            <!-- Tract 1 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Beating Blue And Black.png" class="card-img-top p-3" alt="Tract 1" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">1: Beating Blue And Black For Her Friend</h6>
+                        <p class="card-text flex-grow-1 small">Have you suffered for someone before?</p>
+                        <a href="Beating Blue And Black For Her Friend.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 2 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="An Occult Master.png" class="card-img-top p-3" alt="Tract 2" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">2: An Occult Master Who Became Confused</h6>
+                        <p class="card-text flex-grow-1 small">He never believed all that Jesus said in Matthew 25:41...</p>
+                        <a href="An Occult Master Became Confused.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 3 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="If This Is Heaven.png" class="card-img-top p-3" alt="Tract 3" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">3: If This Is Heaven What Am I Doing Here?</h6>
+                        <p class="card-text flex-grow-1 small">He fell into a trance thrice...</p>
+                        <a href="If This Is Heaven, What Am I Doing Here.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 4 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Good Bye Son.png" class="card-img-top p-3" alt="Tract 4" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">4: Goodbye Son, See You In The Morning</h6>
+                        <p class="card-text flex-grow-1 small">A father and his two sons...</p>
+                        <a href="Goodbye, Son See You In The Morning.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 5 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="He Boasted Not Even God.png" class="card-img-top p-3" alt="Tract 5" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">5: He Boasted Not Even God Can Stop Him</h6>
+                        <p class="card-text flex-grow-1 small">He felt nothing could stop him...</p>
+                        <a href="He Boasted Not Even God Can Stop Him But Something Tragic Happened.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 6 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="He Had A Second Chance.png" class="card-img-top p-3" alt="Tract 6" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">6: He Had A Second Chance But Learnt The Hard Way</h6>
+                        <p class="card-text flex-grow-1 small">His younger brother backslid and stopped following the Lord...</p>
+                        <a href="He Had A Second Chance.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 7 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="He Stole Before Going To Church.png" class="card-img-top p-3" alt="Tract 7" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">7: He Stole Before Going To Church</h6>
+                        <p class="card-text flex-grow-1 small">He knew something happened to him...</p>
+                        <a href="He Stole Before He Came To Church.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 8 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="It Was To Late For Her.png" class="card-img-top p-3" alt="Tract 8" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">8: It Was Too Late For Her To Repent</h6>
+                        <p class="card-text flex-grow-1 small">Her cup was full and then she confessed...</p>
+                        <a href="It Was Too Late For Her.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 9 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Kidnapped But Freed.png" class="card-img-top p-3" alt="Tract 9" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">9: Kidnapped But Freed Because Of His Pastor</h6>
+                        <p class="card-text flex-grow-1 small">Jesus has paid the price for your sin...</p>
+                        <a href="Kidnapped But Freed Because.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 10 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Lodged In The Guest House.png" class="card-img-top p-3" alt="Tract 10" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">10: Lodged In The Guest House For Immorality</h6>
+                        <p class="card-text flex-grow-1 small">Conviction came upon her...</p>
+                        <a href="Lodged In The Guest House For Immorality.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 11 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Mocked For His Work.png" class="card-img-top p-3" alt="Tract 11" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">11: Mocked For His Work, He Became A Pillar</h6>
+                        <p class="card-text flex-grow-1 small">He dedicated his entire life for the service of the Lord...</p>
+                        <a href="Mocked For His Works.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 12 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Renounced By His Father.png" class="card-img-top p-3" alt="Tract 12" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">12: Renounced by His Father, Died An Armed Robber</h6>
+                        <p class="card-text flex-grow-1 small">So many people dreaded him...</p>
+                        <a href="Renounced By His Father Through The Court.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 13 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="She Was Counting And Stealing.png" class="card-img-top p-3" alt="Tract 13" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">13: She Was Counting And Stealing Church Money</h6>
+                        <p class="card-text flex-grow-1 small">She could no longer continue the stealing...</p>
+                        <a href="She Was Caught Stealing.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 14 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Shot Dead By His Police Father.png" class="card-img-top p-3" alt="Tract 14" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">14: Shot Dead By His Police Father</h6>
+                        <p class="card-text flex-grow-1 small">Before his father the days of mercy were over...</p>
+                        <a href="Shot Dead By His Police Father.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 15 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Surrendered Their Guns.png" class="card-img-top p-3" alt="Tract 15" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">15: Surrendered Their Guns To The Bishop</h6>
+                        <p class="card-text flex-grow-1 small">The bishop warned them never to go back...</p>
+                        <a href="Surrendered Their Guns To The Bishop.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 16 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="The Final Day For Him To Be Initiated.png" class="card-img-top p-3" alt="Tract 16" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">16: Final Day To Be Initiated Into A Campus Cult</h6>
+                        <p class="card-text flex-grow-1 small">Do you know how he escaped?</p>
+                        <a href="The Final Day For Him To Be Initiated.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 17 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Vowed To Be A Millionaire.png" class="card-img-top p-3" alt="Tract 17" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">17: Vowed To Be A Millionaire At 30</h6>
+                        <p class="card-text flex-grow-1 small">He was so tenacious...</p>
+                        <a href="Vowed To Be A Millionaire At The Age Of Thirty.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 18 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Vowed to Wipe Out The Bible.png" class="card-img-top p-3" alt="Tract 18" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">18: Vowed To Wipe Out The Bible But Something Happened</h6>
+                        <p class="card-text flex-grow-1 small">He was veracious in that course...</p>
+                        <a href="Vowed To Wipe Out The Bible.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 19 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="When Two Question Marks.png" class="card-img-top p-3" alt="Tract 19" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">19: When Two Question Marks Became 77 In University</h6>
+                        <p class="card-text flex-grow-1 small">The story of a christian sister.</p>
+                        <a href="When Two Question Mark Became 77.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tract 20 -->
+            <div class="col-xl-3 col-lg-4 col-md-6 reveal-up tract-card">
+                <div class="card h-100 text-center">
+                    <img src="Ended Up As A Cultist.png" class="card-img-top p-3" alt="Tract 20" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h6 class="fw-bold text-dark mb-3">20: He Ended Up As A Cultist In The University</h6>
+                        <p class="card-text flex-grow-1 small">There was a cross fire...</p>
+                        <a href="He Ended Up As A Cultist In The University.pdf" download class="btn btn-outline-custom w-100 mt-auto"><i class="fa-solid fa-download me-2"></i>Download PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Partner & Contact Section -->
+<section class="partner py-5" id="partner" style="background-color: var(--light-green);">
+    <div class="container py-5 reveal-up">
+        <div class="row bg-white rounded-4 shadow p-4 p-md-5 mx-0 border-top border-4 border-warning">
+            <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5" id="contact">
+                <h3 class="section-title text-start mb-4">Connect With The Ministry</h3>
+                <p class="mb-4">Whether you want to partner with us, invite us to your campus for outreach engagements, or simply seek prayers, we are here for you.</p>
+                <div class="d-flex flex-column gap-3">
+                    <a href="mailto:Jesusandreiousarmy@gmail.com" class="text-decoration-none text-dark"><div class="d-flex align-items-center"><div class="bg-light rounded-circle p-3 me-3 text-success"><i class="fas fa-envelope fa-lg"></i></div> <strong>Jesusandreiousarmy@gmail.com</strong></div></a>
+                    <a href="https://wa.me/2347035383837" class="text-decoration-none text-dark"><div class="d-flex align-items-center"><div class="bg-light rounded-circle p-3 me-3 text-success"><i class="fab fa-whatsapp fa-lg"></i></div> <strong>+234 703 538 3837</strong></div></a>
+                    <a href="https://youtube.com/JESUS ANDREIOUS ARMY" class="text-decoration-none text-dark"><div class="d-flex align-items-center"><div class="bg-light rounded-circle p-3 me-3 text-danger"><i class="fab fa-youtube fa-lg"></i></div> <strong>Jesus Andreious Army (YouTube)</strong></div></a>
+                    <a href="https://www.facebook.com/Jesusandreiousarmy" class="text-decoration-none text-dark"><div class="d-flex align-items-center"><div class="bg-light rounded-circle p-3 me-3 text-primary"><i class="fab fa-facebook fa-lg"></i></div> <strong>Jesus Andreious Army (Facebook)</strong></div></a>
+                </div>
+            </div>
+            <div class="col-lg-6 ps-lg-4 border-start-lg">
+                <h3 class="section-title text-start mb-4">Stand With Us</h3>
+                <p>Join us in spreading the word. Fill out the form to become an affiliate, distributor, or to sign up for our newsletter on new teachings.</p>
+                <form action="https://formspree.io/f/mdkwwoyp" method="POST">
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input type="text" name="name" class="form-control bg-light border-0 py-2" placeholder="Full Name" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" name="email" class="form-control bg-light border-0 py-2" placeholder="Email Address" required>
+                        </div>
+                        <div class="col-12">
+                            <textarea name="message" class="form-control bg-light border-0 py-2" rows="4" placeholder="How would you like to partner or support?" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-success w-100 py-2 mt-2" style="font-weight: 600;">Submit Partnership Request <i class="fa-solid fa-paper-plane ms-2"></i></button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Grand Footer -->
+<footer class="footer pt-5 pb-0">
+    <div class="container py-4">
+        <div class="row gy-4">
+            <div class="col-lg-4 col-md-6 pe-lg-5">
+                <h4 class="text-white font-cinzel mb-4"><i class="fa-solid fa-shield-halved me-2" style="color: var(--accent-gold);"></i>JESUS ANDREIOUS ARMY</h4>
+                <p class="text-light opacity-75">A dynamic ministry committed to aggressive evangelism, deep discipleship, and global spiritual revival. We partner with churches and individuals to establish God's kingdom on earth.</p>
+                <p class="text-light opacity-75 mt-3"><i class="fa-solid fa-location-dot me-2 text-warning"></i> Suit D1, Bobsar Complex, 4 Michika Street, off Ahmadu Bello Way, Area 11, FCT Abuja, Nigeria.</p>
+            </div>
+            
+            <div class="col-lg-2 col-md-6">
+                <h5>Navigation</h5>
+                <ul class="list-unstyled d-flex flex-column gap-2">
+                    <li><a href="#hero" class="text-decoration-none"><i class="fa-solid fa-angle-right me-2" style="font-size: 0.8rem;"></i> Home</a></li>
+                    <li><a href="#about" class="text-decoration-none"><i class="fa-solid fa-angle-right me-2" style="font-size: 0.8rem;"></i> About Author</a></li>
+                    <li><a href="#books" class="text-decoration-none"><i class="fa-solid fa-angle-right me-2" style="font-size: 0.8rem;"></i> Books Library</a></li>
+                    <li><a href="#tracts" class="text-decoration-none"><i class="fa-solid fa-angle-right me-2" style="font-size: 0.8rem;"></i> Free Tracts</a></li>
+                    <li><a href="#partner" class="text-decoration-none"><i class="fa-solid fa-angle-right me-2" style="font-size: 0.8rem;"></i> Partner With Us</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+                <h5>Support The Mission</h5>
+                <p class="text-light opacity-75 small">Your financial seeds help us print more tracts and run campus outreaches. (Demo until business account is available).</p>
+                <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" class="mt-3">
+                    <input type="hidden" name="cmd" value="_xclick">
+                    <input type="hidden" name="business" value="">
+                    <input type="hidden" name="item_name" value="Ministry Donation">
+                    <input type="hidden" name="currency_code" value="NGN">
+                    <button type="submit" class="btn btn-outline-warning w-100"><i class="fa-solid fa-hand-holding-heart me-2"></i>Sow a Seed (PayPal)</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sub Footer -->
+    <div class="footer-bottom mt-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 opacity-75 text-light">&copy; 2026 Jesus Andreious Army / Jerry Emeseh. All rights reserved.</p>
+            <div class="text-center text-md-end">
+                <p class="mb-0 opacity-75 text-light" style="font-size: 0.8rem;">Powered by <strong>WEALTHY WEB SOLUTIONS</strong></p>
+                <!-- Kept the img tag ready for your WWS logo -->
+                <img src="WWS_Logo.png" alt="WEALTHY WEB SOLUTIONS" width="80" class="mt-1" onerror="this.style.display='none'"> 
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backToTop" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Navbar Scroll Effect
+    window.addEventListener('scroll', function() {
+        const navbar = document.querySelector('.navbar');
+        if (window.scrollY > 50) {
+            navbar.style.padding = '10px 0';
+            navbar.style.boxShadow = '0 4px 15px rgba(0, 0, 0, 0.1)';
+        } else {
+            navbar.style.padding = '15px 0';
+            navbar.style.boxShadow = '0 4px 15px rgba(0, 0, 0, 0.05)';
+        }
+    });
+
+    // Smooth scrolling for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            if(targetId === '#') return;
+            const target = document.querySelector(targetId);
+            if(target) {
+                const navHeight = document.querySelector('.navbar').offsetHeight;
+                window.scrollTo({
+                    top: target.offsetTop - navHeight,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // Back to top Button logic
+    const mybutton = document.getElementById("backToTop");
+    window.addEventListener('scroll', () => {
+        if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+            mybutton.classList.add("show");
+        } else {
+            mybutton.classList.remove("show");
+        }
+    });
+    mybutton.addEventListener('click', () => {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    });
+
+    // Dynamic Scroll Reveal Animation ("Good Scrolls")
+    document.addEventListener('DOMContentLoaded', function(){
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting){
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-up').forEach(el => {
+            observer.observe(el);
+        });
+    });
+</script>
+
+</body>
+</html>
